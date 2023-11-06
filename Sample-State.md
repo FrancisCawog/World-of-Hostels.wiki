@@ -1,8 +1,8 @@
 ``` json
 {
-  entities: {
-    users: {
-      1: {
+  "entities": {
+    "users": {
+      "1": {
         id: 1,
         firt_name: "Brad",
         last_name: "Mckringle",
@@ -10,7 +10,7 @@
         password_digest: "123456789",
         session_token: "123gv7trfcvrdy"
       },
-      2: {
+      "2": {
         id: 2,
         firt_name: "Jason",
         last_name: "Zhang",
