@@ -1,4 +1,4 @@
-Bluebird, a Twitter clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
+World of Hostels, a Hostel World clone, is a booking website that allows users to reserve hostels all around the world.
 
 [1. Hosting (04/03/20xx)](https://github.com/FrancisCawog/World-of-Hostels/wiki/MVP-List/_edit#1-hosting-040320xx)
 
