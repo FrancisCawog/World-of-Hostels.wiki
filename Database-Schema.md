@@ -6,17 +6,38 @@
 | first_name | string | not null |
 | last_name | string | not null |
 | email | string | not null, unique |
+| phone | bigint | unique |
 | password_digest | string | not null |
 | session_token | string | not null, indexed, unique |
 | nationality | string |  |
 | profile_pic | string |  |
-| countries_visited | string |  |
-| properties_visited | string |  |
+| countries_visited | array |  |
+| properties_visited | array |  |
 | date_of_birth | date |  |
 | age | integer |  |
-| upcoming_trips | string |  |
-| previous_trips | string |  |
+| upcoming_trips | array |  |
+| previous_trips | array |  |
 ## listings
+| Column Name | Data Type | Details |
+| --- | --- | --- |
+| id | bigint | not null, primary key |
+| host_id | bigint | not null, foreign key |
+| property_name | string | not null |
+| property_type| string | not null |
+| address | string | not null, unique |
+| city | string | not null |
+| country | string | not null |
+| description | text | |
+| facilities | text | |
+| house_rules | text | |
+| rooms | array | not null |
+| price | integer | not null |
+| ratings_and_reviews | array | |
+| distance_from_city_center | bigint | not null |
+| latitude | float | not null |
+| longitude | float | not null |
+| has_wifi? | boolean | |
+| has_breakfast? | boolean | |
 
 ## rooms
 
