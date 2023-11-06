@@ -92,8 +92,8 @@
         "guest_id": 2,
         "num_guests": 2,
         "num_nights": 7,
-        "start_date": 12/12/2022,
-        "end_date": 12/20/2022,
+        "start_date": "2022-12-12",
+        "end_date": "2022-12-19",
         "total_price": 131.91
       },
       "2": {
@@ -102,8 +102,8 @@
         "guest_id": 1,
         "num_guests": 1,
         "num_nights": 2,
-        "start_date": 11/12/2023,
-        "end_date": 11/14/2023,
+        "start_date": "2023-11-12",
+        "end_date": "2023-11-14",
         "total_price": 11.13,
       }
     },
