@@ -50,7 +50,12 @@
 | available_beds | integer | not null |
 | price | bigint | not null |
 
-
 ## reviews
+| Column Name | Data Type | Details |
+| --- | --- | --- |
+| id | | |
+| | | |
+| | | |
+| | | |
 
 ## reservations
