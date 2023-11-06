@@ -64,11 +64,24 @@
         "has_breakfast?": true,
       }
     },
-    "likes": {
+    "rooms": {
       "1": {
         "id": 1, 
-        "userId": 2,
-        "chirpId": 1
+        "listing_id": 1,
+        "type": "private",
+        "description": "private room located on the second floor, fits 3 people",
+        "num_bed": 2,
+        "available_beds": 2,
+        "price": 22.52
+      },
+     "2": {
+        "id": 2, 
+        "listing_id": 2,
+        "type": "shared",
+        "description": "shared room of up to 8 people. 4 bunk beds",
+        "num_bed": 8,
+        "available_beds": 3,
+        "price": 2.91
       }
     }
   },
