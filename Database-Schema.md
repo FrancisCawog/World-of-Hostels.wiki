@@ -43,6 +43,7 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | bigint | not null, primary key |
+| listing_id | bigint | not null, foreign key |
 | type | string | not null |
 | description | text | |
 | bed_type | string | not null |
@@ -74,6 +75,8 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | bigint | not null, primary key |
+| listing_id | bigint | not null, foreign key|
+| user_id | bigint | not null, foreign key 
 | review| array |  |
 | guest_id | bigint | not null, foreign key |
 | num_guests | integer | not null |
