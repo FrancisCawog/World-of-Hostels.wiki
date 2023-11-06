@@ -107,6 +107,26 @@
         "total_price": 11.13,
       }
     },
+    "reviews": {
+      "1": {
+        "id": 1, 
+        "listing_id": 1,
+        "user_id": 2,
+        "reservation_id": 1,
+        "security": 10,
+        "security": 2,
+        "security": 2,
+        "security": 2,
+        "security": 2,
+        "security": 2,
+      },
+      "2": {
+        "id": 2, 
+        "listing_id": 1,
+        "user_id": 1,
+        "reservation_id": 2
+      }
+    }
   },
   "ui": {
     "loading": true,
