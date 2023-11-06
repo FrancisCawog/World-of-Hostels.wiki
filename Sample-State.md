@@ -83,7 +83,30 @@
         "available_beds": 3,
         "price": 2.91
       }
-    }
+    },
+    "reservations": {
+      "1": {
+        "id": 1, 
+        "listing_id": 1,
+        "review": [9.1, "amazing place"],
+        "guest_id": 2,
+        "num_guests": 2,
+        "num_nights": 7,
+        "start_date": 12/12/2022,
+        "end_date": 12/20/2022,
+        "total_price": 131.91
+      },
+      "2": {
+        "id": 2, 
+        "listing_id": 2,
+        "guest_id": 1,
+        "num_guests": 1,
+        "num_nights": 2,
+        "start_date": 11/12/2023,
+        "end_date": 11/14/2023,
+        "total_price": 11.13,
+      }
+    },
   },
   "ui": {
     "loading": true,
