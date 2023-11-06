@@ -4,7 +4,7 @@ Welcome to the World-of-Hostels wiki!
 
 [World of Hostels Heroku]() (this link doesn't work yet :P)
 
-+ [MVP List](mvp List)
++ [[Link Text|WikiPage]]
 + [Schema](database schema)
 + [Routes] (routes)
 + [Sample State] (sample-state)
