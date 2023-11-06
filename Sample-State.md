@@ -25,7 +25,7 @@
         date_of_birth: 12/03/2001,
         age: 22,
         upcoming_trips: [67846127489,728594721547,08103800183],
-        previous_trips: [897391379173197],
+        previous_trips: [897391379173197]
       },
     },
     listings: {
