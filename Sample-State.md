@@ -2,14 +2,6 @@
 {
   entities: {
     users: {
-      1: {
-        id: 1,
-        firt_name: "Brad",
-        last_name: "Mckringle",
-        email: "Irock123@gmail.com",
-        password_digest: "123456789",
-        session_token: "123gv7trfcvrdy",
-      },
       2: {
         id: 2,
         firt_name: "Jason",
