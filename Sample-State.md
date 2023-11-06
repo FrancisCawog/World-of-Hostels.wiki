@@ -1,4 +1,4 @@
-```json
+``` json
 {
   entities: {
     users: {
