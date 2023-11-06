@@ -71,3 +71,13 @@
 | total_score | integer | |
 
 ## reservations
+| Column Name | Data Type | Details |
+| --- | --- | --- |
+| id | bigint | not null, primary key |
+| review| array |  |
+| guest_id | bigint | not null, foreign key |
+| num_guests | integer | not null |
+| num_nights | integer | not null |
+| start_date | date | not null |
+| end_date | date | not null |
+| total_price | bigint | not null |
