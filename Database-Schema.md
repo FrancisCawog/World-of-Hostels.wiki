@@ -62,7 +62,6 @@
 | listing_id | bigint | not null, indexed, foreign key |
 | type | string | not null |
 | description | text | |
-| bed_type | string | not null |
 | num_bed | integer | not null |
 | available_beds | integer | not null |
 | price | bigint | not null |
