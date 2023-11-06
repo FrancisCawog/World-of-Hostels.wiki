@@ -53,9 +53,21 @@
 ## reviews
 | Column Name | Data Type | Details |
 | --- | --- | --- |
-| id | | |
-| | | |
-| | | |
-| | | |
+| id | bigint | not null, primary key |
+| listing_id | bigint | not null, foreign key|
+| user_id | bigint | not null, foreign key |
+| reservation_id | bigint | not null, foreign key |
+| security | integer | |
+| cleanliness | integer | |
+| location | integer | |
+| facilities | integer | |
+| staff | integer | |
+| value_for_money |  integer | |
+| atmosphere | integer | |
+| feedback | text | |
+| about_you | string | |
+| age_group | string | |
+| trip_type | string | |
+| total_score | integer | |
 
 ## reservations
