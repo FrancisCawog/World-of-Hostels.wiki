@@ -21,7 +21,7 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | bigint | not null, primary key |
-| host_id | bigint | not null, foreign key |
+| host_id | bigint | not null, indexed, foreign key |
 | property_name | string | not null |
 | property_type| string | not null |
 | address | string | not null, unique |
@@ -43,7 +43,7 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | bigint | not null, primary key |
-| listing_id | bigint | not null, foreign key |
+| listing_id | bigint | not null, indexed, foreign key |
 | type | string | not null |
 | description | text | |
 | bed_type | string | not null |
@@ -55,9 +55,9 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | bigint | not null, primary key |
-| listing_id | bigint | not null, foreign key|
-| user_id | bigint | not null, foreign key |
-| reservation_id | bigint | not null, foreign key |
+| listing_id | bigint | not null, indexed, foreign key|
+| user_id | bigint | not null, indexed, foreign key |
+| reservation_id | bigint | not null, indexed, foreign key |
 | security | integer | |
 | cleanliness | integer | |
 | location | integer | |
@@ -75,10 +75,10 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | bigint | not null, primary key |
-| listing_id | bigint | not null, foreign key|
-| user_id | bigint | not null, foreign key 
+| listing_id | bigint | not null, indexed, foreign key|
+| user_id | bigint | not null, indexed, foreign key 
 | review| array |  |
-| guest_id | bigint | not null, foreign key |
+| guest_id | bigint | not null, indexed, foreign key |
 | num_guests | integer | not null |
 | num_nights | integer | not null |
 | start_date | date | not null |
