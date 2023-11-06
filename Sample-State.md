@@ -29,15 +29,39 @@
       }
     },
     "listings": {
-      "11": {
-        "id": 11,
-        "username": "blue_macaw",
-        "imgUrl": null       
+      "1": {
+        "id": 1,
+        "host_id": 782,
+        "property_name": "Great Escape Hostel",
+        "property_type": "hostel",
+        "address": "6720 Bay Street, San Diego, California, USA, 78179",
+        "city": "San Diego",
+        "country": "United States of America",
+        "rooms": [3613619,39173917,5615461],
+        "price": 78.12,
+        "distance_from_city_center": 12.1,
+        "latitude": 38.101801830,
+        "longitude": -12.12121244
       },
-      "25": {
-        "id": 25,
-        "username": "blue_toucan",
-        "imgUrl": "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      "2": {
+        "id": 2,
+        "host_id": 7979,
+        "property_name": "Mad Monkey",
+        "property_type": "hostel",
+        "address": "86 Kawloon, Bangkok, Thailand, 912310",
+        "city": "Bangkok",
+        "country": "Thailand",
+        "description": "The best hostel located in all of Thailand. Come and visit to have a great time",
+        "facilities": "Pool, full kitchen, bathroom",
+        "house_rules": "No peeing in pool. Clothes must be worn at all times",
+        "rooms": [3613619,39173917,5615461],
+        "price": 78.12,
+        "ratings_and_reviews": [[10.0, "amazing hostel"],[7.2, "nice hostel but someone peed in the pool"]],
+        "distance_from_city_center": 12.1,
+        "latitude": 38.101801830,
+        "longitude": -12.12121244,
+        "has_wifi?": true,
+        "has_breakfast?": true,
       }
     },
     "likes": {
