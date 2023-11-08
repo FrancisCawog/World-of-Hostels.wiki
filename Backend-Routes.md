@@ -15,6 +15,12 @@
 
 ## `reservations`
 
+* `POST /api/listings/:listings_id/reservations` - creates a reservation
+* `GET /api/user/:user_id/reservations` - return all reservations for the logged in user
+* `PUT /api/reservations/:id` - edits a reservation(dates/guests)
+* `DELETE /api/reservations/:id` - cancels a reservation
+* `GET /api/listings/:listings_id/reservations` - return all reservations for a certain listing
+
 ## `reviews`
 
 ## `rooms`
