@@ -30,6 +30,9 @@
 
 ## `rooms`
 
+* `GET /api/listings/listing_id/rooms` - lists all the rooms for a specific listing
+* `PATCH /api/listings/listing_id/rooms/room_id` - updates the specific room for a specific listing
+
 ## `session`
 
 * `POST /api/session` - login
