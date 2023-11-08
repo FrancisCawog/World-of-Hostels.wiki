@@ -20,12 +20,8 @@
         "phone": "7182308921",
         "nationality": "American",
         "profile_pic": "my_pic.jpg",
-        "countries_visited": ["Greece", "Japan", "South Africa"],
-        "properties_visited": [192, 35124, 10823, 5820],
         "date_of_birth": "2001-12-03",
-        "age": 22,
-        "upcoming_trips": [67846127489, 728594721547, 8103800183],
-        "previous_trips": [897391379173197]
+        "age": 22
       }
     },
     "listings": {
