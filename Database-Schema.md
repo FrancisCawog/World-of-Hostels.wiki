@@ -11,12 +11,8 @@
 | session_token | string | not null, indexed, unique |
 | nationality | string |  |
 | profile_pic | string |  |
-| countries_visited | array |  |
-| properties_visited | array |  |
 | date_of_birth | date |  |
 | age | integer |  |
-| upcoming_trips | array |  |
-| previous_trips | array |  |
 
 * index on email, unique: true
 * index on phone, unique: true
