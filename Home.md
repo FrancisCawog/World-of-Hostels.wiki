@@ -9,4 +9,3 @@ Welcome to the World-of-Hostels wiki!
 + [[Frontend Routes and Components|Frontend Routes and Components]]
 + [[Sample State|Sample State]]
 + [[Backend Routes|Backend Routes]]
-+ [[Wireframes|wireframes]]
