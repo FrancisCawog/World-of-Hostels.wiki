@@ -2,7 +2,7 @@ World of Hostels, a Hostel World clone, is a booking website that allows users t
 
 ## [1. Hosting ](https://github.com/FrancisCawog/World-of-Hostels/wiki/MVP-List/_edit#1-hosting-040320xx)
 
-## [2. New account creation, login, and guest/demo login (04/04, 2 days)](https://github.com/FrancisCawog/World-of-Hostels/wiki/MVP-List/_edit#2-new-account-creation-login-and-guestdemo-login-0404-2-days)
+## [2. New account creation, login, and guest/demo login (04/08, 2 days)](https://github.com/FrancisCawog/World-of-Hostels/wiki/MVP-List/_edit#2-new-account-creation-login-and-guestdemo-login-0404-2-days)
 
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
