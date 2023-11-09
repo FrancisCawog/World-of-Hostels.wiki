@@ -33,8 +33,6 @@
         "address": "6720 Bay Street, San Diego, California, USA, 78179",
         "city": "San Diego",
         "country": "United States of America",
-        "rooms": [3613619,39173917,5615461],
-        "price": 78.12,
         "distance_from_city_center": 12.1,
         "latitude": 38.101801830,
         "longitude": -12.12121244
