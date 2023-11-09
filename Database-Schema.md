@@ -1,12 +1,12 @@
 # Postgres Database Schema
-## users
+## `users`
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | `id` | bigint | not null, primary key |
 | `first_name` | string | not null |
 | `last_name` | string | not null |
 | `email` | string | not null, indexed, unique |
-| `phone` | bigint | indexed, unique |
+| `phone` | string | indexed, unique |
 | `password_digest` | string | not null |
 | `session_token` | string | not null, indexed, unique |
 | `nationality` | string |  |
@@ -20,12 +20,8 @@
 * `has_many :listings`
 * `has_many :reservations`
 * `has_many :reviews`
-* `has_many` previous_trips through `:reservations`
-* `has_many` upcoming_trips through `:reservations`
-* `has_many` countries_visited through `:reservations`
-* `has_many` properties_visited through `:reservations`
 
-## listings
+## `listings`
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | `id` | bigint | not null, primary key |
@@ -39,7 +35,6 @@
 | `facilities` | text | |
 | `house_rules` | text | |
 | `rooms` | array | not null |
-| `price` | integer | not null |
 | `ratings_and_reviews` | array | |
 | `distance_from_city_center` | bigint | not null |
 | `latitude` | float | not null |
@@ -55,7 +50,7 @@
 * `has_many :rooms`
 * `belongs_to :owner`
 
-## rooms
+## `rooms`
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | `id` | bigint | not null, primary key |
@@ -64,13 +59,13 @@
 | `description` | text | |
 | `num_bed` | integer | not null |
 | `available_beds` | integer | not null |
-| `price` | bigint | not null |
+| `price` | float | not null |
 
 * `listing_id` references `listings`
 * index on `listing_id`
 * `belongs_to :listing`
 
-## reviews
+## `reviews`
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | `id` | bigint | not null, primary key |
@@ -100,7 +95,7 @@
 * `belongs_to :listing`
 * `belongs_to :reservation`
 
-## reservations
+## `reservations`
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | `id` | bigint | not null, primary key |
