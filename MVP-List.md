@@ -1,13 +1,13 @@
 World of Hostels, a Hostel World clone, is a booking website that allows users to reserve hostels all around the world.
 
-## [1. Hosting ](https://github.com/FrancisCawog/World-of-Hostels/wiki/MVP-List/_edit#1-hosting-040320xx)
+## [1. Hosting ](https://github.com/FrancisCawog/World-of-Hostels/wiki/MVP-List/_edit#1-hosting)
 
-## [2. New account creation, login, and guest/demo login (04/08, 2 days)](https://github.com/FrancisCawog/World-of-Hostels/wiki/MVP-List/_edit#2-new-account-creation-login-and-guestdemo-login-0404-2-days)
+## [2. New account creation, login, and guest/demo login (04/09, 2 days)](https://github.com/FrancisCawog/World-of-Hostels/wiki/MVP-List/_edit#2-new-account-creation-login-and-guestdemo-login-0409-2-days)
 
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (creating chirps & likes)
-## [3. Listings (04/13, 3 days)](https://github.com/FrancisCawog/World-of-Hostels/wiki/MVP-List/_edit#3-chirps-0406-2-days)
+## [3. Listings (04/13, 3 days)](https://github.com/FrancisCawog/World-of-Hostels/wiki/MVP-List/_edit#3-chirps-0413-3-days)
 
 - Users will be able to see different listings.
 - Listings will have pictures, location, facilities, and other attributes.
