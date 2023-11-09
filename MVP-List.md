@@ -6,7 +6,7 @@ World of Hostels, a Hostel World clone, is a booking website that allows users t
 
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (creating chirps & likes)
+* Users can't use certain features without logging in
 ## [3. Listings (04/13, 3 days)](https://github.com/FrancisCawog/World-of-Hostels/wiki/MVP-List/_edit#3-chirps-0413-3-days)
 
 - Users will be able to see different listings.
