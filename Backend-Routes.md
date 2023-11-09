@@ -23,7 +23,6 @@
 
 ## `reviews`
 
-* `GET /api/listings/:listing_id/reviews` - lists all the reviews for a certain listing
 * `PUT /api/listings/:listing_id/reviews` - creates a new review for a certain listing
 * `GET /api/users/:user_id/reviews` - lists all the reviews the logged in user created
 * `GET /api/users/:user_id/reviews/:listing_id` - lists a specific review the logged in user created
