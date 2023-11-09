@@ -83,7 +83,7 @@
 | `about_you` | string | |
 | `age_group` | string | |
 | `trip_type` | string | |
-| `total_score` | integer | |
+| `total_score` | float | |
 
 * `listing_id` references `listings`
 * index on `listing_id`
