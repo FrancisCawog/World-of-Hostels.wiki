@@ -1,4 +1,4 @@
-** `/`
+ `/`
 - homepage
 - search bar
 - 
