@@ -20,6 +20,10 @@
 * `has_many :listings`
 * `has_many :reservations`
 * `has_many :reviews`
+* `has_many previous_trips through :reservations`
+* `has_many upcoming_trips through :reservations`
+* `has_many countries_visited through :reservations`
+* `has_many properties_visited through :reservations`
 
 ## listings
 | Column Name | Data Type | Details |
