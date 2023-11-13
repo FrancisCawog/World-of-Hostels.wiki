@@ -92,7 +92,6 @@
 | --- | --- | --- |
 | `id` | bigint | not null, primary key |
 | `listing_id` | bigint | not null, indexed, foreign key|
-| `review` | array |  |
 | `user_id` | bigint | not null, indexed, foreign key |
 | `num_guests` | integer | not null |
 | `num_nights` | integer | not null |
