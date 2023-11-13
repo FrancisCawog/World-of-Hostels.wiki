@@ -17,7 +17,6 @@
 * index on `email, unique: true`
 * index on `phone, unique: true`
 * index on `session_token, unique: true`
-* `has_many :listings`
 * `has_many :reservations`
 * `has_many :reviews`
 
@@ -25,7 +24,6 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | `id` | bigint | not null, primary key |
-| `host_id` | bigint | not null, indexed, foreign key |
 | `property_name` | string | not null |
 | `property_type`| string | not null |
 | `address` | string | not null, indexed, unique |
@@ -42,8 +40,6 @@
 | `has_wifi?` | boolean | |
 | `has_breakfast?` | boolean | |
 
-* `host_id` references `users`
-* index on `host_id`
 * index on `address, unique: true`
 * `has_many :reservations`
 * `has_many :reviews`
