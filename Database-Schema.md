@@ -44,7 +44,6 @@
 * `has_many :reservations`
 * `has_many :reviews`
 * `has_many :rooms`
-* `belongs_to :owner`
 
 ## `rooms`
 | Column Name | Data Type | Details |
