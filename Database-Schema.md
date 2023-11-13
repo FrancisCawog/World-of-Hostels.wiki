@@ -32,9 +32,6 @@
 | `description` | text | |
 | `facilities` | text | |
 | `house_rules` | text | |
-| `rooms` | array | not null |
-| `ratings_and_reviews` | array | |
-| `distance_from_city_center` | bigint | not null |
 | `latitude` | float | not null |
 | `longitude` | float | not null |
 | `has_wifi?` | boolean | |
@@ -67,18 +64,18 @@
 | `listing_id` | bigint | not null, indexed, foreign key|
 | `user_id` | bigint | not null, indexed, foreign key |
 | `reservation_id` | bigint | not null, indexed, foreign key |
-| `security` | integer | |
-| `cleanliness` | integer | |
-| `location` | integer | |
-| `facilities` | integer | |
-| `staff` | integer | |
-| `value_for_money` |  integer | |
-| `atmosphere` | integer | |
+| `security` | integer | not null |
+| `cleanliness` | integer | not null |
+| `location` | integer | not null |
+| `facilities` | integer | not null |
+| `staff` | integer | not null |
+| `value_for_money` | integer | not null |
+| `atmosphere` | integer | not null |
 | `feedback` | text | |
-| `about_you` | string | |
-| `age_group` | string | |
-| `trip_type` | string | |
-| `total_score` | float | |
+| `about_you` | string | not null |
+| `age_group` | string | not null |
+| `trip_type` | string | not null |
+| `total_score` | float | not null |
 
 * `listing_id` references `listings`
 * index on `listing_id`
