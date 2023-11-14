@@ -12,7 +12,6 @@
 
 * `GET /api/listings` - returns all listings
 * `GET /api/listings/:id` - returns a specific listing
-* `PATCH /api/listings/:id` - updates a specific listing
 
 ## `reservations`
 
