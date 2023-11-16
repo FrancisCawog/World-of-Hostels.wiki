@@ -27,11 +27,6 @@
 * `GET /api/users/:user_id/reviews` - lists all the reviews the logged in user created
 * `GET /api/users/:user_id/reviews/:listing_id` - lists a specific review the logged in user created
 
-## `rooms`
-
-* `GET /api/listings/:listing_id/rooms` - lists all the rooms for a specific listing
-* `PATCH /api/rooms/:room_id` - updates the specific room for a specific listing
-
 ## `session`
 
 * `POST /api/session` - login
