@@ -29,6 +29,8 @@
 | `address` | string | not null, indexed, unique |
 | `city` | string | not null |
 | `country` | string | not null |
+| `check_in` | string | not null |
+| `check_out` | string | not null |
 | `description` | text | |
 | `facilities` | text | |
 | `house_rules` | text | |
