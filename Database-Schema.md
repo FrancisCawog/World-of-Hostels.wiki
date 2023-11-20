@@ -95,6 +95,7 @@
 | `id` | bigint | not null, primary key |
 | `listing_id` | bigint | not null, indexed, foreign key|
 | `user_id` | bigint | not null, indexed, foreign key |
+| `room_id` | bigint | not null, indexed, foreign key |
 | `num_guests` | integer | not null |
 | `num_nights` | integer | not null |
 | `start_date` | date | not null |
@@ -104,6 +105,8 @@
 * `listing_id` references `listings`
 * index on `listing_id`
 * `index` on `user_id`
+* `index` on `room_id`
 * `belongs_to :listing`
 * `belongs_to :user`
+* `belongs_to :room`
 * `has_one :review`
