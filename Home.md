@@ -2,7 +2,7 @@ Welcome to the World-of-Hostels wiki!
 
 # World of Hostels Proposal
 
-[World of Hostels Render]() (this link doesn't work yet :P)
+[World of Hostels Render](http://world-of-hostels.onrender.com)
 
 + [[MVP List|MVP List]]
 + [[Schema|Database Schema]]
